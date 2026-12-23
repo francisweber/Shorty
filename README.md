@@ -1,5 +1,18 @@
 # Shorty 2.0
 
+> [!IMPORTANT]
+> This repository has been archived and is no longer
+> actively maintained.
+>
+> Development continues in
+> [Shorty Core](https://github.com/francisweber/Shorty-Core).
+>
+> Please use the new repository for installation,
+> documentation, updates, and new projects.
+>
+> This repository remains available for historical
+> reference and existing installations.
+
 **Shorty** is a CMS-independent development and build platform for building project-authored frontends and static websites.
 
 Shorty is a focused frontend development and build tool, not a CMS or all-in-one website platform. Shorty 2.0 uses Twig and generates complete static websites.
